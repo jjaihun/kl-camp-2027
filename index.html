@@ -95,7 +95,7 @@ ul.plain{margin:14px 0 0;padding-left:1.1em;color:var(--ink2);font-size:15px}ul.
 <div class="fact o"><i></i><b>28~32°C</b><span>연중 여름, 오후에 스콜</span></div>
 <a class="fact" href="#rate"><i></i><b>1링깃 ≈ <span id="frate" style="display:inline;font-size:inherit;color:inherit;margin:0">318</span>원</b><span><em>계산기 열기 ›</em></span></a>
 </div>
-<a class="card pad go" href="#packing"><div class="row"><b>준비물 체크</b><span class="num" id="hprog"></span></div><div class="pbar"><i id="hbar"></i></div></a>
+<a class="card pad go" href="#packing"><div class="row"><b>어학원 준비물 체크</b><span class="num" id="hprog"></span></div><div class="pbar"><i id="hbar"></i></div></a>
 
 <h2 class="sh">먼저 결론</h2>
 <div class="card pad"><h3>소모품은 현지에서 사는 편이 맞습니다</h3><p>호텔은 2026년 11월에 문을 연 AEON Mall KL Midtown과 같은 단지입니다. 슈퍼마켓, 다이소, 드럭스토어, 유니클로가 걸어서 1분입니다. 한국에서는 약, 아이가 쓰던 것, 캠프 첫날 필요한 것만 챙기면 됩니다.</p></div>
@@ -149,6 +149,10 @@ ul.plain{margin:14px 0 0;padding-left:1.1em;color:var(--ink2);font-size:15px}ul.
 .cl p{grid-column:1/-1;margin:0 0 0 37px;font-size:15px;color:var(--ink2)}
 .cl .tg{align-self:start;margin-top:2px}
 .q{font-weight:500;color:var(--ink2);font-size:14px;white-space:nowrap}
+.cl.ac li{padding:15px 0}
+.tg.hb{background:var(--green-t);color:var(--green)}.tg.op{background:var(--orange-t);color:var(--orange)}
+.pane>h3 .cnt{font-size:13px;font-weight:600;color:var(--ink2);margin-left:8px}
+.arow{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin:22px 4px 0;font-size:13px;color:var(--ink2)}
 .skip li{padding:18px 0;border-bottom:1px solid var(--line);display:grid;gap:6px}
 .skip b{font-weight:650;text-decoration:line-through;text-decoration-color:var(--orange-s);text-decoration-thickness:2px}
 .skip span{color:var(--ink2);font-size:15px}
@@ -157,9 +161,37 @@ ul.plain{margin:14px 0 0;padding-left:1.1em;color:var(--ink2);font-size:15px}ul.
 @media (max-width:420px){.prog{flex-basis:100%;text-align:right}}
 </style>
 <section class="view" id="packing">
-<div class="vt"><h1>준비물</h1><p>2주, 세 사람 기준으로 줄인 목록입니다.</p></div>
-<nav class="seg" aria-label="준비물 보기"><a href="#packing" data-seg="pack" class="on">챙길 것</a><a href="#skip" data-seg="skip">빼도 되는 것</a></nav>
-<div class="pane on" data-pane="pack">
+<div class="vt"><h1>준비물</h1><p>어학원이 보내 준 목록과 온라인 후기로 정리한 목록, 두 가지입니다.</p></div>
+<nav class="seg" aria-label="준비물 보기"><a href="#packing" data-seg="academy" class="on">어학원 추천</a><a href="#online" data-seg="online">온라인 추천</a></nav>
+<div class="pane on" data-pane="academy">
+<p class="lead">어학원에서 보내 준 한 달 살기 준비물 리스트입니다. 어학원 안내대로 참고용이니 필요한 것만 골라 준비하세요. 2주 일정이라 수량은 줄여도 됩니다.</p>
+<div class="arow"><span><span class="tg hb">호텔 비치</span> 호텔에 있다고 안내된 것</span><span class="prog num" id="aprog" aria-live="polite"></span></div>
+<h3>여권 등 중요물품<span class="cnt num">8</span></h3>
+<div class="card"><ul class="cl ac"><li><label><input type="checkbox" id="ac-C5"><span>여권</span></label></li><li><label><input type="checkbox" id="ac-C6"><span>여권 사본</span></label><p>분실 시 대비</p></li><li><label><input type="checkbox" id="ac-C7"><span>여권 사진</span></label></li><li><label><input type="checkbox" id="ac-C8"><span>트레블월렛 / 토스카드 등</span></label></li><li><label><input type="checkbox" id="ac-C9"><span>여분 비자카드</span></label></li><li><label><input type="checkbox" id="ac-C10"><span>달러</span></label></li><li><label><input type="checkbox" id="ac-C11"><span>5만원권 지폐</span></label><p>환전시 편리</p></li><li><label><input type="checkbox" id="ac-C12"><span>여행자보험 증권</span></label></li></ul></div>
+<h3>의복류<span class="cnt num">10</span></h3>
+<div class="card"><ul class="cl ac"><li><label><input type="checkbox" id="ac-C13"><span>티셔츠</span></label></li><li><label><input type="checkbox" id="ac-C14"><span>바지</span></label></li><li><label><input type="checkbox" id="ac-C15"><span>양말</span></label></li><li><label><input type="checkbox" id="ac-C16"><span>속옷</span></label></li><li><label><input type="checkbox" id="ac-C17"><span>잠옷</span></label></li><li><label><input type="checkbox" id="ac-C18"><span>긴바지</span></label></li><li><label><input type="checkbox" id="ac-C19"><span>얇은 가디건</span></label></li><li><label><input type="checkbox" id="ac-C20"><span>모자</span></label></li><li><label><input type="checkbox" id="ac-C21"><span>운동화</span></label></li><li><label><input type="checkbox" id="ac-C22"><span>샌들 또는 크록스</span></label></li></ul></div>
+<h3>물놀이<span class="cnt num">6</span></h3>
+<div class="card"><ul class="cl ac"><li><label><input type="checkbox" id="ac-C26"><span>수영복</span></label></li><li><label><input type="checkbox" id="ac-C27"><span>수영모</span></label></li><li><label><input type="checkbox" id="ac-C28"><span>수경</span></label></li><li><label><input type="checkbox" id="ac-C29"><span>아쿠아 슈즈</span></label></li><li><label><input type="checkbox" id="ac-C30"><span>구명조끼</span></label><span class="tg op">선택</span></li><li><label><input type="checkbox" id="ac-C31"><span>조끼형 튜브허용</span></label></li></ul></div>
+<h3>욕실용<span class="cnt num">12</span></h3>
+<div class="card"><ul class="cl ac"><li><label><input type="checkbox" id="ac-C32"><span>샤워기 필터 (헤드교환용)</span></label></li><li><label><input type="checkbox" id="ac-C33"><span>샤워필터 리필</span></label></li><li><label><input type="checkbox" id="ac-C34"><span>화장실 세면대 필터</span></label></li><li><label><input type="checkbox" id="ac-C35"><span>샴푸</span></label><span class="tg hb">호텔 비치</span></li><li><label><input type="checkbox" id="ac-C36"><span>린스</span></label><span class="tg hb">호텔 비치</span></li><li><label><input type="checkbox" id="ac-C37"><span>바디워시</span></label><span class="tg hb">호텔 비치</span></li><li><label><input type="checkbox" id="ac-C38"><span>샤워볼</span></label><span class="tg hb">호텔 비치</span></li><li><label><input type="checkbox" id="ac-C39"><span>폼클렌저</span></label></li><li><label><input type="checkbox" id="ac-C40"><span>치약</span></label><span class="tg hb">호텔 비치</span></li><li><label><input type="checkbox" id="ac-C41"><span>칫솔</span></label><span class="tg hb">호텔 비치</span></li><li><label><input type="checkbox" id="ac-C42"><span>바디로션</span></label><span class="tg hb">호텔 비치</span></li><li><label><input type="checkbox" id="ac-C43"><span>욕실슬리퍼</span></label></li></ul></div>
+<h3>화장품<span class="cnt num">7</span></h3>
+<div class="card"><ul class="cl ac"><li><label><input type="checkbox" id="ac-C46"><span>썬크림 - 얼굴용</span></label></li><li><label><input type="checkbox" id="ac-C47"><span>썬크림 - 바디용</span></label></li><li><label><input type="checkbox" id="ac-C48"><span>팩</span></label></li><li><label><input type="checkbox" id="ac-C49"><span>스킨</span></label></li><li><label><input type="checkbox" id="ac-C50"><span>에센스</span></label></li><li><label><input type="checkbox" id="ac-C51"><span>크림</span></label></li><li><label><input type="checkbox" id="ac-C52"><span>수딩 젤</span></label></li></ul></div>
+<h3>식품류<span class="cnt num">10</span></h3>
+<div class="card"><ul class="cl ac"><li><label><input type="checkbox" id="ac-C55"><span>미니 밥솥</span></label></li><li><label><input type="checkbox" id="ac-C56"><span>햇반</span></label><p>현지 구입시 비쌈</p></li><li><label><input type="checkbox" id="ac-C57"><span>컵라면</span></label></li><li><label><input type="checkbox" id="ac-C58"><span>라면</span></label></li><li><label><input type="checkbox" id="ac-C59"><span>레토르트 식품</span></label></li><li><label><input type="checkbox" id="ac-C60"><span>김 / 김자반</span></label></li><li><label><input type="checkbox" id="ac-C61"><span>통조림</span></label></li><li><label><input type="checkbox" id="ac-C62"><span>고추장</span></label></li><li><label><input type="checkbox" id="ac-C63"><span>고추가루</span></label></li><li><label><input type="checkbox" id="ac-C64"><span>각종 양념</span></label><p>소금/ 설탕/ 기름 외에는 한국 제품 비쌈</p></li></ul></div>
+<h3>주방류<span class="cnt num">8</span></h3>
+<div class="card"><ul class="cl ac"><li><label><input type="checkbox" id="ac-H5"><span>비닐장갑</span></label></li><li><label><input type="checkbox" id="ac-H6"><span>비닐팩</span></label></li><li><label><input type="checkbox" id="ac-H7"><span>지퍼백</span></label></li><li><label><input type="checkbox" id="ac-H8"><span>식 가위</span></label></li><li><label><input type="checkbox" id="ac-H9"><span>물통</span></label></li><li><label><input type="checkbox" id="ac-H10"><span>플라스틱 밀폐용기</span></label></li><li><label><input type="checkbox" id="ac-H11"><span>고무장갑</span></label><p>필요시 /호텔 제공 안됨</p></li><li><label><input type="checkbox" id="ac-H12"><span>과도</span></label><p>큰 칼은 호텔 비치</p></li></ul></div>
+<h3>약류<span class="cnt num">22</span></h3>
+<div class="card"><ul class="cl ac"><li><label><input type="checkbox" id="ac-H14"><span>대일밴드</span></label><p>밴드 / 습윤밴드 / 방수 밴드 등</p></li><li><label><input type="checkbox" id="ac-H15"><span>후시딘</span></label></li><li><label><input type="checkbox" id="ac-H16"><span>물파스</span></label></li><li><label><input type="checkbox" id="ac-H17"><span>소화제</span></label></li><li><label><input type="checkbox" id="ac-H18"><span>두통약</span></label></li><li><label><input type="checkbox" id="ac-H19"><span>설사약 (지사제)</span></label></li><li><label><input type="checkbox" id="ac-H20"><span>타이레놀</span></label></li><li><label><input type="checkbox" id="ac-H21"><span>부루펜</span></label></li><li><label><input type="checkbox" id="ac-H22"><span>종합감기약</span></label></li><li><label><input type="checkbox" id="ac-H23"><span>각종연고</span></label></li><li><label><input type="checkbox" id="ac-H24"><span>메디폼</span></label></li><li><label><input type="checkbox" id="ac-H25"><span>체온계</span></label></li><li><label><input type="checkbox" id="ac-H26"><span>백초</span></label></li><li><label><input type="checkbox" id="ac-H27"><span>알콜솜</span></label></li><li><label><input type="checkbox" id="ac-H28"><span>처방감기약</span></label></li><li><label><input type="checkbox" id="ac-H29"><span>안연고</span></label></li><li><label><input type="checkbox" id="ac-H30"><span>소염진통제</span></label></li><li><label><input type="checkbox" id="ac-H31"><span>리도맥스</span></label></li><li><label><input type="checkbox" id="ac-H32"><span>화상메디폼</span></label></li><li><label><input type="checkbox" id="ac-H33"><span>유산균</span></label></li><li><label><input type="checkbox" id="ac-H34"><span>모기약(버물리)</span></label></li><li><label><input type="checkbox" id="ac-H35"><span>기타영양제</span></label></li></ul></div>
+<h3>전자제품류<span class="cnt num">3</span></h3>
+<div class="card"><ul class="cl ac"><li><label><input type="checkbox" id="ac-H38"><span>여행용 코드 변환기</span></label><p>여유 분</p></li><li><label><input type="checkbox" id="ac-H39"><span>멀티탭</span></label></li><li><label><input type="checkbox" id="ac-H40"><span>휴대폰 충전기</span></label></li></ul></div>
+<h3>학용품<span class="cnt num">10</span></h3>
+<div class="card"><ul class="cl ac"><li><label><input type="checkbox" id="ac-H43"><span>수학 공부</span></label></li><li><label><input type="checkbox" id="ac-H44"><span>필통</span></label></li><li><label><input type="checkbox" id="ac-H45"><span>필기구</span></label></li><li><label><input type="checkbox" id="ac-H46"><span>어학원 등원 가방</span></label></li><li><label><input type="checkbox" id="ac-H47"><span>연필깍이</span></label></li><li><label><input type="checkbox" id="ac-H48"><span>네임펜 + 매직</span></label></li><li><label><input type="checkbox" id="ac-H49"><span>노트</span></label></li><li><label><input type="checkbox" id="ac-H50"><span>읽을 책</span></label></li><li><label><input type="checkbox" id="ac-H51"><span>색연필</span></label></li><li><label><input type="checkbox" id="ac-H52"><span>어학원 용 물병</span></label></li></ul></div>
+<h3>기타잡류<span class="cnt num">13</span></h3>
+<div class="card"><ul class="cl ac"><li><label><input type="checkbox" id="ac-H56"><span>물티슈</span></label></li><li><label><input type="checkbox" id="ac-H57"><span>손톱깎이</span></label></li><li><label><input type="checkbox" id="ac-H58"><span>빨래줄</span></label></li><li><label><input type="checkbox" id="ac-H60"><span>우산 또는 양산</span></label></li><li><label><input type="checkbox" id="ac-H61"><span>돈 지갑</span></label></li><li><label><input type="checkbox" id="ac-H62"><span>머리 빗</span></label></li><li><label><input type="checkbox" id="ac-H63"><span>고무줄</span></label></li><li><label><input type="checkbox" id="ac-H64"><span>썬글라스</span></label></li><li><label><input type="checkbox" id="ac-H65"><span>세탁세제</span></label><span class="tg hb">호텔 비치</span></li><li><label><input type="checkbox" id="ac-H66"><span>유연제</span></label><p>호텔 제공 안됨</p></li><li><label><input type="checkbox" id="ac-H67"><span>돌돌이</span></label></li><li><label><input type="checkbox" id="ac-H68"><span>접이식 장바구니</span></label></li><li><label><input type="checkbox" id="ac-H69"><span>여성위생용</span></label></li></ul></div>
+<p class="note">체크한 내용은 이 기기에 저장됩니다.</p>
+</div>
+<div class="pane" data-pane="online">
+<p class="lead">다녀온 가족들의 온라인 후기를 바탕으로 2주, 세 사람 기준으로 줄인 목록입니다.</p>
 <div class="legend">
 <span><span class="tg k">한국</span> 한국에서 챙기기</span>
 <span><span class="tg l">현지</span> 도착해서 사기</span>
@@ -247,9 +279,8 @@ ul.plain{margin:14px 0 0;padding-left:1.1em;color:var(--ink2);font-size:15px}ul.
 </ul></div>
 
 <p class="note">체크한 내용은 이 기기에 저장됩니다.</p>
-</div>
-<div class="pane" data-pane="skip">
-<p class="lead">인터넷의 준비물 목록은 대부분 콘도에서 한 달을 사는 가족 기준입니다. 레지던스에서 2주를 지내는 이번 일정에는 짐만 되는 것들입니다.</p>
+<div class="grp"><h3>빼도 되는 것</h3><span>온라인 목록에는 있지만 이번에는 짐이 되는 것</span></div>
+<p class="lead" style="margin-top:12px">인터넷의 준비물 목록은 대부분 콘도에서 한 달을 사는 가족 기준입니다. 레지던스에서 2주를 지내는 이번 일정에는 짐만 되는 것들입니다.</p>
 <div class="card"><ul class="skip">
 <li><b>즉석밥, 라면 박스째</b><span>외식이 생각보다 많아 남습니다. 필요하면 한인마트에서 낱개로.</span></li>
 <li><b>옷 14일치</b><span>7일치와 세탁 한두 번으로 충분합니다.</span></li>
@@ -533,7 +564,7 @@ html:not(.js) .tabs{display:none}
   function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
   function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
   /* 화면 전환: 해시 하나가 화면(과 세그먼트)을 정한다 */
-  var R={home:['home'],packing:['packing','pack'],skip:['packing','skip'],places:['places','shops'],shops:['places','shops'],eat:['places','eat'],see:['places','see'],talk:['talk'],rate:['rate'],info:['info']};
+  var R={home:['home'],packing:['packing','academy'],online:['packing','online'],skip:['packing','online'],places:['places','shops'],shops:['places','shops'],eat:['places','eat'],see:['places','see'],talk:['talk'],rate:['rate'],info:['info']};
   var last={};
   function go(){
     var h=(location.hash||'').slice(1); if(!R[h])h='home';
@@ -551,15 +582,16 @@ html:not(.js) .tabs{display:none}
   /* 체크리스트 */
   var KEY='kl-camp-checks',state={};
   try{state=JSON.parse(get(KEY)||'{}')||{}}catch(e){state={}}
-  var boxes=$('.cl input[type=checkbox]'),prog=document.getElementById('prog'),hprog=document.getElementById('hprog'),hbar=document.getElementById('hbar');
-  function count(){var n=boxes.filter(function(b){return b.checked}).length;prog.textContent=n+' / '+boxes.length+' 완료';hprog.textContent=n+' / '+boxes.length;hbar.style.width=(boxes.length?n/boxes.length*100:0)+'%'}
+  var boxes=$('.cl input[type=checkbox]'),ab=$('[data-pane=academy] .cl input'),ob=$('[data-pane=online] .cl input'),aprog=document.getElementById('aprog'),prog=document.getElementById('prog'),hprog=document.getElementById('hprog'),hbar=document.getElementById('hbar');
+  function done(a){return a.filter(function(b){return b.checked}).length}
+  function count(){var a=done(ab),o=done(ob);prog.textContent=o+' / '+ob.length+' 완료';aprog.textContent=a+' / '+ab.length+' 완료';hprog.textContent=a+' / '+ab.length;hbar.style.width=(ab.length?a/ab.length*100:0)+'%'}
   boxes.forEach(function(b){if(state[b.id])b.checked=true;b.addEventListener('change',function(){state[b.id]=b.checked;set(KEY,JSON.stringify(state));count()})});
   count();
-  var chips=$('.chip'),rows=$('.cl li');
+  var chips=$('.chip'),rows=$('[data-pane=online] .cl li');
   chips.forEach(function(c){c.addEventListener('click',function(){var f=c.getAttribute('data-f');
     chips.forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false')});
     rows.forEach(function(r){r.hidden=!(f==='all'||r.getAttribute('data-s')===f)});
-    $('[data-pane=pack] .card').forEach(function(cd){var any=$('li',cd).some(function(l){return !l.hidden});cd.hidden=!any;var h=cd.previousElementSibling;if(h&&h.tagName==='H3')h.hidden=!any});
+    $('[data-pane=online] .card').forEach(function(cd){var any=$('li',cd).some(function(l){return !l.hidden});cd.hidden=!any;var h=cd.previousElementSibling;if(h&&h.tagName==='H3')h.hidden=!any});
   })});
 
   /* 출발까지 남은 날 */
